@@ -1,28 +1,39 @@
 package com.vti.entity;
 
 public class Person {
-	public String name;
-	public int age;
+//	Thuộc tính
+	protected String name;
+	private int age;
 
-//	Hàm contructor
 	public Person() {
-//		this.name = "daonq123";
-//		this.age = 45;
+		super();
+		// TODO Auto-generated constructor stub
 	}
 
-	public Person(String p_name, int p_age) {
-		this.name = p_name;
-		this.age = p_age;
+	public Person(String name, int age) {
+		super();
+		this.name = name;
+		this.age = age;
 	}
 
-//	
-	public void showInfo() {
-		System.out.println("...");
+	public String getName() {
+		return name;
 	}
 
-	@Override
-	public String toString() {
-		return "Person [name=" + name + ", age=" + age + "]";
+	public void setName(String name) {
+		this.name = name;
 	}
 
+	public int getAge() {
+		return age;
+	}
+
+	public void setAge(int age) {
+		this.age = age;
+	}
+
+// Khai báo ra hàm
+	public void goToVTI() {
+		System.out.println("Go To VTI!!");
+	}
 }
