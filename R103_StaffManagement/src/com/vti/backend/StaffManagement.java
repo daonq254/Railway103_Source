@@ -1,16 +1,20 @@
 package com.vti.backend;
 
+import java.util.ArrayList;
 import java.util.Scanner;
 
 import com.vti.entity.Engineer;
+import com.vti.entity.Staff;
 import com.vti.entity.Staff.Gender;
 
 public class StaffManagement {
 	private Scanner scanner;
+	private ArrayList<Staff> staffList;
 
 	public StaffManagement() {
 		super();
 		scanner = new Scanner(System.in);
+		staffList = new ArrayList<Staff>();
 	}
 
 	// thêm mới cán bộ
@@ -56,6 +60,7 @@ public class StaffManagement {
 
 //			Tạo đối tượng Engineer
 			Engineer engineer = new Engineer(nameEngineer, ageEngineer, gender, addressEngineer, specializedEngineer);
+			staffList.add(engineer);
 			break;
 //			Thêm Worker
 		case 2:
