@@ -27,7 +27,13 @@ public class Program {
 				staffManagement.addNewStaff();
 				break;
 			case 2:
+				System.out.println("Tìm kiếm theo họ tên. ");
+				staffManagement.findByName();
+				break;
 
+			case 3:
+				System.out.println("Hiện thị thông tin về danh sách các cán bộ");
+				staffManagement.showListStaff();
 				break;
 			default:
 				break;

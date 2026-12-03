@@ -56,4 +56,9 @@ public class Staff {
 		this.address = address;
 	}
 
+	@Override
+	public String toString() {
+		return "Staff [name=" + name + ", age=" + age + ", gender=" + gender + ", address=" + address + "]";
+	}
+
 }
