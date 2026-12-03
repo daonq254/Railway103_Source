@@ -20,4 +20,10 @@ public class Worker extends Staff {
 		this.rank = rank;
 	}
 
+	@Override
+	public void other() {
+		// TODO Auto-generated method stub
+
+	}
+
 }

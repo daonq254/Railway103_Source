@@ -5,6 +5,6 @@ public class Test {
 		Person person_test = new Person();
 //		person_test.name = "test";
 //		person_test.age = 60;
-		person_test.showInfo();
+//		person_test.showInfo();
 	}
 }

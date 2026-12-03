@@ -1,6 +1,6 @@
 package com.vti.entity;
 
-public class Staff {
+public abstract class Staff {
 	private String name;
 	private int age;
 	private Gender gender;
@@ -10,6 +10,12 @@ public class Staff {
 		MALE, FEMALE, UNKNOWN
 
 	}
+
+//	public abstract void gotoVTI();
+//
+//	public abstract void rollup();
+
+	public abstract void other();
 
 	public Staff(String name, int age, Gender gender, String address) {
 		super();

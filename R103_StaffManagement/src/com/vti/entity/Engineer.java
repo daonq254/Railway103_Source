@@ -1,6 +1,6 @@
 package com.vti.entity;
 
-public class Engineer extends Staff {
+public class Engineer extends Staff implements IStaff {
 	private String specialized;
 
 	public Engineer() {
@@ -19,6 +19,24 @@ public class Engineer extends Staff {
 
 	public void setSpecialized(String specialized) {
 		this.specialized = specialized;
+	}
+
+	@Override
+	public void gotoVTI() {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public void rollup() {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public void other() {
+		// TODO Auto-generated method stub
+
 	}
 
 }
