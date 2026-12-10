@@ -21,4 +21,8 @@ public class Demo1 {
 		System.out.println("Tuổi của bạn là: " + age);
 		System.out.println("Điểm GPA của bạn là: " + gpa);
 	}
+
+	public static void otherFunction() {
+
+	}
 }
