@@ -1,18 +1,30 @@
 package com.vti.frontend;
 
+import java.io.FileInputStream;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
+import java.util.Properties;
 
 import com.vti.utils.ScannerUtils;
 
 public class Program2 {
 	public static void main(String[] args) {
 //		Chức năng 1: Hiển thị danh sách phòng ban
-		String url = "jdbc:mysql://localhost:3306/testingsystem?autoReconnect=true&useSSL=false&characterEncoding=latin1";
-		String user = "root";
-		String password = "root";
+//		String url = "jdbc:mysql://localhost:3306/testingsystem?autoReconnect=true&useSSL=false&characterEncoding=latin1";
+//		String user = "root";
+//		String password = "root";
+
+		Properties properties = new Properties();
+
 		try {
+			properties.load(new FileInputStream(
+					"C:\\Users\\ThinkPad\\eclipse-workspace\\Railway103\\R103_AccountManagement_DB\\src\\com\\vti\\resources\\database.properties"));
+
+			String url = properties.getProperty("url");
+			String user = properties.getProperty("user");
+			String password = properties.getProperty("password");
+
 			Connection connection = DriverManager.getConnection(url, user, password);
 
 			System.out.println("Mời bạn nhập thông tin phòng ban cần thêm");
