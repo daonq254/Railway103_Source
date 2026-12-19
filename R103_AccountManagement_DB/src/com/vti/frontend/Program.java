@@ -21,7 +21,8 @@ public class Program {
 //			
 			while (resultSet.next()) {
 				System.out.println(
-						resultSet.getInt("DepartmentID") + "          " + resultSet.getString("DepartmentName"));
+//						resultSet.getInt("DepartmentID") + "          " + resultSet.getString("DepartmentName"));
+						resultSet.getInt(1) + "          " + resultSet.getString(2));
 			}
 		} catch (Exception e) {
 			e.printStackTrace();
