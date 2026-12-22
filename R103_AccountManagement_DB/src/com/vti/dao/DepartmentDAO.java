@@ -37,4 +37,9 @@ public class DepartmentDAO {
 		return listDepartments;
 
 	}
+
+//	
+	public void addNewDepartment() {
+
+	}
 }

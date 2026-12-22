@@ -21,9 +21,17 @@ public class DepartmentBackend {
 		List<Department> listDepartments = departmentDAO.getListDepartmentDAO();
 
 //		
+//		In theo dạng bảng biểu
+		System.out.println("+------------------------+--------------------------+");
+		System.out.println("|              ID        |          NAME            |");
+		System.out.println("+------------------------+--------------------------+");
 //		In thông tin phòng ban
 		for (Department department : listDepartments) {
-			System.out.println(department.toString());
+//			System.out.println("|              " + department.getId() + "        |          " + department.getName()
+//					+ "            |");
+
+			System.out.format("| %-22d | %-24s |%n", department.getId(), department.getName());
+			System.out.println("+---------------------------------------------------+");
 		}
 
 	}
