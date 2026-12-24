@@ -8,7 +8,7 @@ import java.util.List;
 import com.vti.backend.datalayer.DepartmentRepository;
 import com.vti.entity.Department;
 
-public class DepartmentService {
+public class DepartmentService implements IDepartmentService {
 	DepartmentRepository departmentRepository;
 
 	public DepartmentService() throws FileNotFoundException, IOException {

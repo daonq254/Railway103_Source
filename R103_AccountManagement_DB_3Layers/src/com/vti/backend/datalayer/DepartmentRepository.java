@@ -10,7 +10,7 @@ import java.util.List;
 import com.vti.entity.Department;
 import com.vti.utils.JdbcUtils;
 
-public class DepartmentRepository {
+public class DepartmentRepository implements IDepartmentRepository {
 	private JdbcUtils jdbcUtils;
 
 	public DepartmentRepository() throws FileNotFoundException, IOException {
