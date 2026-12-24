@@ -65,6 +65,8 @@ public class Program {
 
 	private static void getMenuDepartment()
 			throws ClassNotFoundException, FileNotFoundException, SQLException, IOException {
+		DepartmentFunction departmentFunction = new DepartmentFunction();
+
 		while (true) {
 			String leftAlignFormat = "| %-72s |%n";
 			System.out.format("+--------------------------------------------------------------------------+%n");
@@ -80,6 +82,8 @@ public class Program {
 			System.out.format("+--------------------------------------------------------------------------+%n");
 			switch (ScannerUtils.inputIntPositive()) {
 			case 1:
+//				Hiển thị danh sách phòng ban
+				departmentFunction.getListDepartment();
 				break;
 			case 2:
 				break;
@@ -117,6 +121,7 @@ public class Program {
 			System.out.format("+--------------------------------------------------------------------------+%n");
 			switch (ScannerUtils.inputIntPositive()) {
 			case 1:
+
 				break;
 			case 2:
 				break;
