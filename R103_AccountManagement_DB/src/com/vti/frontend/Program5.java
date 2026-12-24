@@ -15,7 +15,7 @@ public class Program5 {
 
 		while (true) {
 			System.out.println("================= Lựa chọn đối tượng cần quản lý===================");
-			System.out.format("|          %-56s|%n", "1. Quan lý phòng ban");
+			System.out.format("|          %-56s|%n", "1. Quản lý phòng ban");
 			System.out.format("|          %-56s|%n", "2. Quản lý vị trí");
 			System.out.format("|          %-56s|%n", "3. Quản lý Accoun");
 			System.out.println("====================================================================");
