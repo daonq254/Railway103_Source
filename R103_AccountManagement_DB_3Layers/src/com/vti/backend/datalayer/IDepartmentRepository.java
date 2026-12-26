@@ -7,4 +7,6 @@ import com.vti.entity.Department;
 
 public interface IDepartmentRepository {
 	public List<Department> getListDepartment() throws ClassNotFoundException, SQLException;
+
+	public Department getDepartmentByID(int idFind) throws ClassNotFoundException, SQLException;
 }

@@ -7,6 +7,7 @@ import java.util.List;
 
 import com.vti.backend.presentationlayer.DepartmentController;
 import com.vti.entity.Department;
+import com.vti.utils.ScannerUtils;
 
 public class DepartmentFunction {
 
@@ -32,4 +33,27 @@ public class DepartmentFunction {
 		System.out.format("+--------+-----------------------+%n");
 
 	}
+
+// Hàm tìm kiếm phòng ban theo ID
+	public void getDepartmentByID() throws ClassNotFoundException, SQLException {
+		System.out.println(" Tìm kiếm phòng ban theo ID");
+		System.out.println("Bạn hãy nhập vào ID của phòng ban cần tìm kiếm");
+		int idFind = ScannerUtils.inputIntPositive();
+//		Tìm phòng ban theo ID
+		Department department = departmentController.getDepartmentByID(idFind);
+
+//		Hiển thị
+		if (department != null) {
+			String leftAlignFormat = "| %-6d | %-21s |%n";
+			System.out.format("+--------+-----------------------+%n");
+			System.out.format("|   ID   | Department Name       |%n");
+			System.out.format("+--------+-----------------------+%n");
+			System.out.format(leftAlignFormat, department.getId(), department.getName());
+			System.out.format("+--------+-----------------------+%n");
+		} else {
+			System.out.println("Không tồn tại phòng này trên HT");
+		}
+
+	}
+
 }
