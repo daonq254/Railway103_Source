@@ -34,4 +34,9 @@ public class DepartmentController {
 		return departmentService.createNewDepartment(newNameDepartment);
 	}
 
+	public Boolean updateDepartmentName(int id_Update, String newName) throws ClassNotFoundException, SQLException {
+		// TODO Auto-generated method stub
+		return departmentService.updateDepartmentName(id_Update, newName);
+	}
+
 }

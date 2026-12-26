@@ -71,4 +71,15 @@ public class DepartmentFunction {
 		}
 	}
 
+	public void updateDepartmentName() throws ClassNotFoundException, SQLException {
+		System.out.println("Chức năng cập nhật tên phòng ban");
+		System.out.println("Mời bạn nhập vào ID của phòng ban");
+		int id_Update = ScannerUtils.inputIntPositive();
+
+		System.out.println("Mời bạn nhập vào tên mới của phòng ban");
+		String newName = ScannerUtils.inputString();
+
+		Boolean resultUpdate = departmentController.updateDepartmentName(id_Update, newName);
+	}
+
 }

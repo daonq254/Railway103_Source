@@ -35,4 +35,10 @@ public class DepartmentService implements IDepartmentService {
 		// TODO Auto-generated method stub
 		return departmentRepository.createNewDepartment(newNameDepartment);
 	}
+
+	@Override
+	public Boolean updateDepartmentName(int id_Update, String newName) throws ClassNotFoundException, SQLException {
+		// TODO Auto-generated method stub
+		return departmentRepository.updateDepartmentName(id_Update, newName);
+	}
 }

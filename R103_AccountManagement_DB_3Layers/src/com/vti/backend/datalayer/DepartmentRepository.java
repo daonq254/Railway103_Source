@@ -65,4 +65,26 @@ public class DepartmentRepository implements IDepartmentRepository {
 		}
 
 	}
+
+	@Override
+	public Boolean updateDepartmentName(int id_Update, String newName) throws ClassNotFoundException, SQLException {
+		Department depID = getDepartmentByID(id_Update);
+		if (depID == null) {
+			return false;
+		} else {
+			String sql = "UPDATE Department SET DepartmentName = ? WHERE (DepartmentID = ?);";
+			PreparedStatement preStatement = jdbcUtils.createPrepareStatement(sql);
+			preStatement.setNString(1, newName);
+			preStatement.setInt(2, id_Update);
+			int result = preStatement.executeUpdate();
+			if (result == 1) {
+				jdbcUtils.disConnection();
+				return true;
+			} else {
+				jdbcUtils.disConnection();
+				return false;
+			}
+
+		}
+	}
 }

@@ -11,4 +11,6 @@ public interface IDepartmentRepository {
 	public Department getDepartmentByID(int idFind) throws ClassNotFoundException, SQLException;
 
 	public Boolean createNewDepartment(String newNameDepartment) throws ClassNotFoundException, SQLException;
+
+	public Boolean updateDepartmentName(int id_Update, String newName) throws ClassNotFoundException, SQLException;
 }
