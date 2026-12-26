@@ -49,4 +49,20 @@ public class DepartmentRepository implements IDepartmentRepository {
 			return null;
 		}
 	}
+
+	@Override
+	public Boolean createNewDepartment(String newNameDepartment) throws ClassNotFoundException, SQLException {
+		String sql = "INSERT INTO Department (DepartmentName) VALUES (?);";
+		PreparedStatement preStatement = jdbcUtils.createPrepareStatement(sql);
+		preStatement.setNString(1, newNameDepartment);
+		int result = preStatement.executeUpdate();
+		if (result == 1) {
+			jdbcUtils.disConnection();
+			return true;
+		} else {
+			jdbcUtils.disConnection();
+			return false;
+		}
+
+	}
 }

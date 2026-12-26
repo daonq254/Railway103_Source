@@ -9,4 +9,6 @@ public interface IDepartmentService {
 	public List<Department> getListDepartment() throws ClassNotFoundException, SQLException;
 
 	public Department getDepartmentByID(int idFind) throws ClassNotFoundException, SQLException;
+
+	public Boolean createNewDepartment(String newNameDepartment) throws ClassNotFoundException, SQLException;
 }

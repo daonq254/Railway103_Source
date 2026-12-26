@@ -66,6 +66,7 @@ public class Program {
 			case 3:
 				break;
 			case 4:
+				departmentFunction.createNewDepartment();
 				break;
 			case 5:
 				break;

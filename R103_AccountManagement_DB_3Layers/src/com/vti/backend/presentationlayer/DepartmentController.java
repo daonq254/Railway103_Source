@@ -29,4 +29,9 @@ public class DepartmentController {
 		return departmentService.getDepartmentByID(idFind);
 	}
 
+	public Boolean createNewDepartment(String newNameDepartment) throws ClassNotFoundException, SQLException {
+		// TODO Auto-generated method stub
+		return departmentService.createNewDepartment(newNameDepartment);
+	}
+
 }

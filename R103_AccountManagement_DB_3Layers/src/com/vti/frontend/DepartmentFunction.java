@@ -56,4 +56,19 @@ public class DepartmentFunction {
 
 	}
 
+	public void createNewDepartment() throws ClassNotFoundException, SQLException {
+		System.out.println("Tạo phòng ban mới");
+		System.out.println("Mời bạn nhập vào tên phòng ban cần tạo");
+		String newNameDepartment = ScannerUtils.inputString();
+
+		Boolean result_CreateNewDepartment = departmentController.createNewDepartment(newNameDepartment);
+
+		if (result_CreateNewDepartment) {
+			System.out.println("Tạo mới phòng ban thành công");
+		} else {
+			System.out.println("Tạo mới phòng ban Không thành công");
+
+		}
+	}
+
 }
